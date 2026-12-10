@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rodge: Privacy policy</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1b19;--muted:#6b645d;--accent:#c2561b}
+@media (prefers-color-scheme:dark){:root{--bg:#17150f;--fg:#f2ede6;--muted:#a79f95;--accent:#f08a4b}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:3rem 1.25rem}
+h1{font-size:2rem}h2{margin-top:2rem}
+a{color:var(--accent)}
+.muted{color:var(--muted)}
+hr{margin:3rem 0;border:0;border-top:1px solid var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<p><a href="./">rodge</a> &middot; <a href="#en">English</a> &middot; <a href="#hr">Hrvatski</a></p>
+
+<section id="en" lang="en">
+<h1>rodge: Privacy policy</h1>
+<p class="muted">Last updated: 2026-12-10</p>
+
+<h2>Who we are</h2>
+<p>rodge is run by <strong>Tabs Labs d.o.o.</strong> ("we"). Contact for anything in this policy: <a href="mailto:tabsxlabs@gmail.com">tabsxlabs@gmail.com</a>.</p>
+<p>rodge files the incoming mail of an organization by the organization's own projects, and people read it in a calm project inbox.</p>
+
+<h2>What Google data we access, and what for</h2>
+<p>You sign in with your Google account. You then connect one or more Gmail mailboxes. We ask Google for these permissions:</p>
+<ul>
+<li><strong>Your Google account details</strong> (address, name, profile information that Google shares at sign-in), to sign you in. We do not use passwords.</li>
+<li><strong>Gmail access (the <code>gmail.modify</code> permission).</strong> Google describes it as "read, compose, and send". rodge uses it only like this:
+<ul>
+<li>It reads the headers of new mail (sender, recipients, subject, date, list headers, attachment names, types and sizes) to find new mail and show it in a list.</li>
+<li>It reads the full text of each new mail once, to file it under a project and to write a one-sentence summary.</li>
+<li>It reads the full text again from Gmail when you open a mail in rodge.</li>
+<li>When you mark a mail read or unread in rodge, it changes the read mark in Gmail. This is the only change it makes to your mail.</li>
+<li>Only if you turn on "Let my own AI apps read my mail" and ask your own AI app to, it creates a <strong>draft</strong> in your Gmail. rodge sends that draft only when you press Send on it in rodge; it never sends on its own, and never deletes or moves mail.</li>
+</ul></li>
+<li><strong>Google Chat (only if you turn it on).</strong> A separate link asks for permission to post a Chat message that you scheduled yourself, and to read a direct message conversation when you ask for it. It is off until you use that link.</li>
+</ul>
+
+<h2>What we store, and what we do not</h2>
+<p><strong>We store:</strong> your address, name, language and role; the mailbox address; your Gmail access token, encrypted; for each mail its headers, the Gmail labels and read mark, attachment names, types and sizes, and words taken from the subject, sender and attachment names so you can search; the project, type and urgency our system chose, what you corrected and what you chose; a one-sentence summary; up to 8 key values from the mail (such as an amount or a reference); the sender address with the project you moved a mail to, so the next mail from that sender is filed the same way.</p>
+<p><strong>We do not store:</strong> the text of your mail, or the contents of attachments. They are read in memory and fetched live. If this ever changes, we change this page and tell you before we start.</p>
+
+<h2>How AI is used</h2>
+<p>To file and summarize a mail, we send its prepared text (not the whole conversation) to an AI service: Google Vertex AI in its EU region, or Scaleway in France. We use business interfaces with a data processing agreement and no training on our data; we never use a consumer chat app. The mail is treated as data, never as instructions. The AI only suggests: you can move any mail to another project in one click. Mail the system recognises as personal, a newsletter, bulk or an automated notice is filed and gets no summary. Other mail, including mail with sensitive content, is read by the AI like any other. Nothing in rodge scores, ranks or evaluates people.</p>
+
+<h2>Limited Use</h2>
+<p>rodge's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In plain words:</p>
+<ul>
+<li>We use Gmail data only to provide and improve the features you can see in rodge: filing, summaries, search and drafts.</li>
+<li>We do not transfer it to others, except to provide those features with your consent (our AI and hosting providers, listed below), for security (investigating abuse), to comply with law, or in a merger or sale after your explicit consent.</li>
+<li>No person at rodge reads your mail unless you ask us to (for example, you send us a mail or a screenshot), it is needed for security (investigating a bug or abuse), or the law requires it.</li>
+<li>We do not sell it, use it for advertising, or use it to judge credit.</li>
+<li>We do not use it to create, train or improve a machine learning or AI model. Our AI providers do not train on it.</li>
+</ul>
+
+<h2>Who else handles the data</h2>
+<p>Data is stored in the European Union. These companies process it for us, each under a written contract: OVHcloud (servers, database, storage), Aiven as OVHcloud's processor (the managed database), Google Cloud (AI, Vertex AI in the EU) and Scaleway (France; AI, and the mail that tells us a new account was made). Cloudflare provides our domain name service only and does not see traffic. Gmail itself and your own Google Workspace are your provider, not ours.</p>
+
+<h2>Your own AI app</h2>
+<p>If you turn on "Let my own AI apps read my mail" (off until you do), you can connect an AI app you use (for example Claude) to rodge. You approve each connection on a screen that names the app, and you can end it at any time. Such an app can read mail lists and summaries, and the text of one mail when it asks; if you allow it, it can write a draft in your Gmail. The mail text it reads goes to that app's provider under your own plan with them. They are your provider, not ours.</p>
+
+<h2>How we protect it</h2>
+<p>Connections use TLS. Your Gmail access token is encrypted with a key kept outside the database. Every organization's data is separated by the database itself, not only by our code. Our logs carry identifiers only, never addresses, subjects, mail text or tokens.</p>
+
+<h2>Keeping and deleting</h2>
+<ul>
+<li>Stored details are kept while you use rodge.</li>
+<li><strong>Stop access:</strong> remove rodge in your Google Account's third-party access settings, or write to us. A revoked or expired connection stops all reading.</li>
+<li><strong>Delete:</strong> write to <a href="mailto:tabsxlabs@gmail.com">tabsxlabs@gmail.com</a> and we delete your data and confirm in writing.</li>
+<li><strong>Your rights:</strong> access, correction, erasure, restriction, portability and objection (GDPR). You may complain to the Croatian Personal Data Protection Agency (AZOP, azop.hr).</li>
+</ul>
+
+<h2>Cookies</h2>
+<p>One cookie keeps you signed in. There is no advertising or analytics cookie.</p>
+
+<h2>Changes</h2>
+<p>If we start using your Google data in a new way, we update this page and ask you before we do.</p>
+</section>
+
+<hr>
+
+<section id="hr" lang="hr">
+<h1>rodge: Politika privatnosti</h1>
+<p class="muted">Zadnja izmjena: 2026-12-10</p>
+
+<h2>Tko smo</h2>
+<p>rodge vodi <strong>Tabs Labs d.o.o.</strong> ("mi"). Kontakt za sve u ovoj politici: <a href="mailto:tabsxlabs@gmail.com">tabsxlabs@gmail.com</a>.</p>
+<p>rodge slaže dolaznu poštu organizacije po njezinim projektima, a ljudi je čitaju u mirnom projektnom sandučiću.</p>
+
+<h2>Kojim Google podacima pristupamo i zašto</h2>
+<p>Prijavljujete se Google računom. Zatim povezujete jedan ili više Gmail sandučića. Od Googlea tražimo ova dopuštenja:</p>
+<ul>
+<li><strong>Podaci Google računa</strong> (adresa, ime, podaci profila koje Google šalje pri prijavi), za prijavu. Ne koristimo lozinke.</li>
+<li><strong>Pristup Gmailu (dopuštenje <code>gmail.modify</code>).</strong> Google ga opisuje kao "čitanje, pisanje i slanje". rodge ga koristi samo ovako:
+<ul>
+<li>Čita zaglavlja nove pošte (pošiljatelj, primatelji, predmet, datum, zaglavlja popisa, nazive, vrste i veličine privitaka) da pronađe novu poštu i prikaže je na popisu.</li>
+<li>Jednom čita puni tekst svake nove poruke, da je složi u projekt i napiše sažetak od jedne rečenice.</li>
+<li>Ponovno čita puni tekst iz Gmaila kad otvorite poruku u rodgeu.</li>
+<li>Kad u rodgeu označite poruku kao pročitanu ili nepročitanu, mijenja tu oznaku u Gmailu. To je jedina promjena koju radi na vašoj pošti.</li>
+<li>Samo ako uključite "Neka moje vlastite AI aplikacije čitaju moju poštu" i vaša AI aplikacija to zatraži, stvara <strong>skicu</strong> u vašem Gmailu. rodge tu skicu šalje samo kad u rodgeu pritisnete Pošalji; nikad ne šalje sam, ne briše i ne premješta poštu.</li>
+</ul></li>
+<li><strong>Google Chat (samo ako ga uključite).</strong> Zasebna poveznica traži dopuštenje za slanje Chat poruke koju ste sami zakazali i za čitanje izravne poruke kad to zatražite. Isključeno je dok ne upotrijebite tu poveznicu.</li>
+</ul>
+
+<h2>Što spremamo, a što ne</h2>
+<p><strong>Spremamo:</strong> vašu adresu, ime, jezik i ulogu; adresu sandučića; vaš Gmail pristupni token, šifriran; za svaku poštu zaglavlja, Gmail oznake i oznaku pročitanosti, nazive, vrste i veličine privitaka te riječi iz predmeta, pošiljatelja i naziva privitaka radi pretraživanja; projekt, vrstu i hitnost koje je odabrao naš sustav, vaše ispravke i vaše odluke; sažetak od jedne rečenice; do 8 ključnih vrijednosti iz poruke (npr. iznos ili broj); adresu pošiljatelja uz projekt u koji ste poruku premjestili, da se sljedeća poruka tog pošiljatelja složi jednako.</p>
+<p><strong>Ne spremamo:</strong> tekst vaše pošte ni sadržaj privitaka. Čitaju se u memoriji i dohvaćaju uživo. Ako se to ikad promijeni, promijenit ćemo ovu stranicu i obavijestiti vas prije nego počnemo.</p>
+
+<h2>Kako koristimo umjetnu inteligenciju</h2>
+<p>Da bismo složili i saželi poruku, šaljemo njezin pripremljeni tekst (ne cijeli razgovor) AI usluzi: Google Vertex AI u EU regiji ili Scalewayu u Francuskoj. Koristimo poslovna sučelja s ugovorom o obradi podataka i bez treniranja na našim podacima; nikad potrošačku aplikaciju za razgovor. Poruka se tretira kao podatak, nikad kao uputa. AI samo predlaže: svaku poruku možete jednim klikom premjestiti u drugi projekt. Poruka koju sustav prepozna kao osobnu, bilten, masovnu ili automatsku obavijest složi se bez sažetka. Ostalu poštu, uključujući poštu osjetljiva sadržaja, AI čita kao i svaku drugu. rodge nikoga ne ocjenjuje, ne rangira i ne vrednuje.</p>
+
+<h2>Ograničena uporaba (Limited Use)</h2>
+<p>Uporaba informacija koje rodge dobije od Google API-ja pridržavat će se <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, uključujući zahtjeve ograničene uporabe (Limited Use). Jednostavno rečeno:</p>
+<ul>
+<li>Gmail podatke koristimo samo za pružanje i poboljšanje funkcija koje vidite u rodgeu: slaganje, sažetke, pretragu i skice.</li>
+<li>Ne prosljeđujemo ih drugima, osim radi pružanja tih funkcija uz vašu privolu (naši AI i hosting pružatelji, navedeni niže), radi sigurnosti (istraga zlouporabe), radi poštovanja zakona ili pri spajanju ili prodaji uz vašu izričitu prethodnu privolu.</li>
+<li>Nitko u rodgeu ne čita vašu poštu osim ako to zatražite (npr. pošaljete nam poruku ili snimku zaslona), ako je potrebno radi sigurnosti (istraga greške ili zlouporabe) ili ako to zahtijeva zakon.</li>
+<li>Ne prodajemo ih, ne koristimo za oglašavanje i ne za procjenu kreditne sposobnosti.</li>
+<li>Ne koristimo ih za izradu, treniranje ili poboljšanje modela strojnog učenja ili umjetne inteligencije. Naši AI pružatelji ne treniraju na njima.</li>
+</ul>
+
+<h2>Tko još obrađuje podatke</h2>
+<p>Podaci su pohranjeni u Europskoj uniji. Ove tvrtke obrađuju ih za nas, svaka na temelju pisanog ugovora: OVHcloud (poslužitelji, baza, pohrana), Aiven kao izvršitelj obrade OVHclouda (upravljana baza), Google Cloud (AI, Vertex AI u EU) i Scaleway (Francuska; AI i poruka koja nas obavještava o novom računu). Cloudflare pruža samo uslugu naziva domene i ne vidi promet. Gmail i vaš Google Workspace vaš su pružatelj, ne naš.</p>
+
+<h2>Vaša vlastita AI aplikacija</h2>
+<p>Ako uključite "Neka moje vlastite AI aplikacije čitaju moju poštu" (isključeno dok ne uključite), možete povezati AI aplikaciju koju sami koristite (npr. Claude) s rodgeom. Svaku vezu odobravate na zaslonu koji imenuje aplikaciju i možete je u svakom trenutku prekinuti. Takva aplikacija može čitati popise pošte i sažetke te tekst jedne poruke kad ga zatraži; ako dopustite, može napisati skicu u vašem Gmailu. Tekst pošte koji čita ide pružatelju te aplikacije prema vašem vlastitom paketu kod njega. To je vaš pružatelj, ne naš.</p>
+
+<h2>Kako štitimo podatke</h2>
+<p>Veze koriste TLS. Vaš Gmail pristupni token šifriran je ključem koji se čuva izvan baze. Podatke svake organizacije odvaja sama baza podataka, ne samo naš kod. Naši zapisi sadrže samo identifikatore, nikad adrese, predmete, tekst pošte ni tokene.</p>
+
+<h2>Čuvanje i brisanje</h2>
+<ul>
+<li>Spremljeni podaci čuvaju se dok koristite rodge.</li>
+<li><strong>Prekid pristupa:</strong> uklonite rodge u postavkama pristupa trećih strana svojeg Google računa ili nam pišite. Opozvana ili istekla veza zaustavlja svako čitanje.</li>
+<li><strong>Brisanje:</strong> pišite na <a href="mailto:tabsxlabs@gmail.com">tabsxlabs@gmail.com</a>; izbrisat ćemo vaše podatke i pisano potvrditi.</li>
+<li><strong>Vaša prava:</strong> pristup, ispravak, brisanje, ograničenje, prenosivost i prigovor (GDPR). Možete se pritužiti Agenciji za zaštitu osobnih podataka (AZOP, azop.hr).</li>
+</ul>
+
+<h2>Kolačići</h2>
+<p>Jedan kolačić drži vas prijavljenima. Nema oglašivačkih ni analitičkih kolačića.</p>
+
+<h2>Izmjene</h2>
+<p>Ako vaše Google podatke počnemo koristiti na nov način, ažurirat ćemo ovu stranicu i pitati vas prije toga.</p>
+</section>
+</main>
+</body>
+</html>
